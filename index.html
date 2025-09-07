@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sentinel X Bank Pitch</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+  body { font-family: 'Montserrat', sans-serif; background: #0d1117; color: #f5f5f5; margin:0; }
+  .slide { padding: 50px; min-height: 100vh; display: none; flex-direction: column; justify-content: center; align-items: center; text-align:center; }
+  h1,h2,h3 { margin: 15px 0; color: #1e90ff; }
+  p { margin: 10px 0; font-size: 1.1em; }
+  .diagram img { max-width: 80%; border-radius: 12px; margin: 20px 0; }
+  .btn { padding: 10px 20px; background:#1e90ff; color:#fff; border:none; border-radius:6px; cursor:pointer; font-size:1em; margin-top:20px; }
+  canvas { max-width: 90%; margin-top: 30px; }
+  .slides-nav { position: fixed; bottom: 20px; display: flex; gap: 20px; }
+  a.btn-link { text-decoration:none; display:inline-block; margin-top:20px; background:#1e90ff; color:#fff; padding:10px 20px; border-radius:6px; }
+  .licence { margin-top:20px; background:#111827; padding:20px; border-radius:10px; max-width:600px; }
+  .profile { background:#111827; padding:20px; border-radius:10px; max-width:700px; margin-top:20px; text-align:left; }
+</style>
+</head>
+<body>
+
+<!-- Slide 1: Title -->
+<div class="slide" id="slide1">
+  <h1>Sentinel X Ecosystem</h1>
+  <p>Revolutionizing Zimbabwe’s digital infrastructure & SME services</p>
+  <div class="diagram">
+    <img src="main-logo.png" alt="Sentinel X">
+  </div>
+</div>
+
+<!-- Slide 2: Market Place -->
+<div class="slide" id="slide2">
+  <h2>Market Place - SME Onboarding</h2>
+  <p>Package 1: $12 onboarding + $2.99/month</p>
+  <p>Premium Package: $50 onboarding + $6.99/month</p>
+  <p>Current shops: 8 and growing</p>
+  <a href="https://sentinelxzimbabwe.github.io/sentinelx-marketplace/" class="btn-link" target="_blank">Visit Market Place</a>
+</div>
+
+<!-- Slide 3: EdgeBot MK-II -->
+<div class="slide" id="slide3">
+  <h2>EdgeBot MK-II & Robotics Course</h2>
+  <p>Cost per bot: $60</p>
+  <p>DIY Robotics Course Price: $387.19 per school</p>
+  <p>Target: Sell 5 courses by Month 3</p>
+  <a href="https://edgebotmkii.pythonanywhere.com" class="btn-link" target="_blank">Visit Our Robotics Module</a>
+  <div class="diagram">
+    <img src="IMG_20250825_143327_519.jpg" alt="EdgeBot MK-II">
+    <p>Hands-on DIY robotics module for schools, fostering STEM adoption.</p>
+  </div>
+</div>
+
+<!-- Slide 4: Revenue Projection -->
+<div class="slide" id="slide4">
+  <h2>Projected Revenue ($)</h2>
+  <canvas id="revenueChart"></canvas>
+</div>
+
+<!-- Slide 5: Licences & Funding -->
+<div class="slide" id="slide5">
+  <h2>Licences & Funding Strategy</h2>
+  <div class="licence">
+    <h3>Rural Fixed Broadband Wireless Access (RFBWA) Licence</h3>
+    <p>Price: $20 for 5 years</p>
+    <p>Allows installation and operation of broadband fixed wireless networks in rural areas.</p>
+  </div>
+  <div class="licence">
+    <h3>Community ISP Licence</h3>
+    <p>Price: $50 + $50 renewal fee for 20 years</p>
+    <p>Tax exempt. Enables operation of internet services at community level.</p>
+  </div>
+  <p>Steps to deploy:</p>
+  <ol style="text-align:left; max-width:600px; margin:auto;">
+    <li>Secure initial bank funding (~$1,500)</li>
+    <li>Purchase licences from POTRAZ</li>
+    <li>Negotiate with Liquid for internet backbone access</li>
+    <li>Deploy servers & Wi-Fi nodes in rural and urban areas</li>
+    <li>Integrate Sentinel X Market Place & EdgeBot modules</li>
+    <li>Collect subscription & hosting revenue from SMEs</li>
+    <li>Scale to 200+ shops & expand EdgeBot adoption</li>
+  </ol>
+  <div style="margin-top:20px;">
+    <button class="btn" onclick="window.open('https://sentinelxzimbabwe.github.io/SentX-blog/', '_blank')">Visit Sentinel X Website</button>
+    <button class="btn" onclick="window.open('https://sentinelxzimbabwe.github.io/sentinel-x-official-landing-page-v2.0/', '_blank')">Visit OS Landing Page</button>
+  </div>
+</div>
+
+<!-- Slide 6: Gwabalanda Pilot Project -->
+<div class="slide" id="slide6">
+  <h2>Gwabalanda Pilot Project</h2>
+  <p>Connecting 50-100 houses with uncapped Wi-Fi at $20/month per house</p>
+  <p>Configuring existing routers or providing new routers for users</p>
+  <p>Community-level network as part of Sentinel X ecosystem</p>
+  <div class="diagram">
+    <img src="gwabalanda-connect.png" alt="Gwabalanda Pilot Project">
+  </div>
+  <p>Project by <strong>Mthokozisi Thabiso Sapuwa</strong></p>
+  <p>Graduate Property Developer and Estate Manager at NUST, Class of 2024</p>
+</div>
+
+<!-- Slide 7: Skills & Profile -->
+<div class="slide" id="slide7">
+  <h2>Profile & Skills</h2>
+  <div class="profile">
+    <h3>Mthokozisi Thabiso Sapuwa</h3>
+    <p><strong>Professional Skills for Sentinel X & Beyond:</strong></p>
+    <ul>
+      <li>Full-stack web development (HTML, CSS, Python, Flask, JS)</li>
+      <li>Cloud infrastructure & server orchestration</li>
+      <li>IoT deployment & Wi-Fi mesh networking</li>
+      <li>Robotics design & DIY education modules</li>
+      <li>SME onboarding & e-commerce system design</li>
+      <li>Project management & strategic scaling</li>
+      <li>Financial planning & operational optimization</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Slide 8: Closing / Call to Action -->
+<div class="slide" id="slide8">
+  <h2>Sentinel X: Strategic Growth</h2>
+  <p>Leveraging low-cost licences, high-tech solutions, and SME adoption to build Zimbabwe’s digital future</p>
+  <button class="btn" onclick="alert('Bank presentation executed!')">Execute Pitch</button>
+</div>
+
+<!-- Navigation -->
+<div class="slides-nav">
+  <button class="btn" onclick="navigateSlide(-1)">Prev</button>
+  <button class="btn" onclick="navigateSlide(1)">Next</button>
+</div>
+
+<script>
+let currentSlide = 1;
+const totalSlides = 8;
+
+function showSlide(n) {
+  if (n > totalSlides) currentSlide = 1;
+  else if (n < 1) currentSlide = totalSlides;
+  else currentSlide = n;
+
+  for(let i=1;i<=totalSlides;i++){
+    document.getElementById('slide'+i).style.display='none';
+  }
+  document.getElementById('slide'+currentSlide).style.display='flex';
+}
+
+function navigateSlide(n){
+  showSlide(currentSlide + n);
+}
+
+// Initialize first slide
+showSlide(currentSlide);
+
+// Revenue Chart
+const ctx = document.getElementById('revenueChart').getContext('2d');
+const revenueChart = new Chart(ctx, {
+    type: 'bar',
+    data: {
+        labels: ['Month 1','Month 2','Month 3','Month 4','Month 5','Month 6'],
+        datasets: [{
+            label: 'Revenue ($)',
+            data: [500, 1200, 2500, 4000, 5800, 7200],
+            backgroundColor: '#1e90ff'
+        }]
+    },
+    options: {
+        responsive: true,
+        plugins: {
+            legend: { display: false },
+            title: { display: true, text: 'Projected Revenue Growth' }
+        },
+        scales: {
+            y: { beginAtZero: true }
+        }
+    }
+});
+</script>
+
+</body>
+</html>
